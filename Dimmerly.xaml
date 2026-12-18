@@ -55,7 +55,7 @@
       <Border Width="1" Height="15" Margin="13,0" Background="#5B6273"/>
       <Path Stroke="#D0D9EC" StrokeThickness="1.5" StrokeLineJoin="Round" StrokeStartLineCap="Round" StrokeEndLineCap="Round" Data="M2,1 H16 Q18,1 18,3 V11 Q18,13 16,13 H2 Q0,13 0,11 V3 Q0,1 2,1Z M9,13 V17 M5,17 H13"/>
       <TextBlock Name="Device" Margin="8,0,0,0" VerticalAlignment="Center" Foreground="#D1DAEA" FontFamily="Segoe UI Semibold" FontSize="13" MaxWidth="161" TextTrimming="CharacterEllipsis" Text="Display"/>
-      <ComboBox Name="Monitors" Visibility="Collapsed" Margin="8,0,0,0" Width="163" Height="29" VerticalContentAlignment="Center" AutomationProperties.Name="Display"/>
+      <ComboBox Foreground="#142036" Name="Monitors" Visibility="Collapsed" Margin="8,0,0,0" Width="163" Height="29" VerticalContentAlignment="Center" AutomationProperties.Name="Display"/>
      </StackPanel>
      <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
       <Button Name="Refresh" ToolTip="Reconnect to the display (F5)" AutomationProperties.Name="Refresh display"><Path Stroke="#F6F7FF" StrokeThickness="1.65" StrokeLineJoin="Round" StrokeStartLineCap="Round" StrokeEndLineCap="Round" Data="M15,6 A7,7 0 1 0 15,11 M15,1 V6 H10"/></Button>
